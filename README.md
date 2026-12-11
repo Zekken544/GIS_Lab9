@@ -6,14 +6,12 @@ Python нь IDW, налуу, хажуугийн зүг, D8, хуримтлал, 
 
 QGIS нь хаяалбар, TIN, DEM-ийн зөрүү, `comparison.csv` үүсгэнэ. WhiteboxTools суусан бол `WHITEBOX_EXE`-д `whitebox_tools.exe`-ийн бүтэн замыг өгнө. Whitebox хуримтлалд төв нүд ордог тул харьцуулахдаа 1-ийг хасна. Захын нүдэнд гарах чиглэл ба тэнцүү уналтыг сонгох дүрмээс шалтгаалж D8 код зөрж болно.
 
-**Ажиллуулах**
+## Үр дүнгийн зураг
 
-1. Энэ хавтсанд PowerShell нээгээд `py -3 surface_algorithms.py` командыг ажиллуулна.
-2. QGIS 3 → Plugins → Python Console хэсэгт доорх командыг оруулаад энэ хавтасны `qgis_surface.py` файлыг сонгоно.
+**Налуу, хажуугийн зүг ба урсац**
 
-```python
-from qgis.PyQt.QtWidgets import QFileDialog
-import runpy
-script = QFileDialog.getOpenFileName(None, "QGIS скрипт сонгох", "", "*.py")[0]
-if script: runpy.run_path(script, run_name="__main__")
-```
+![Налуу, хажуугийн зүг ба урсац](screenshots/python.png)
+
+**Python ба QGIS-ийн төв нүдний харьцуулалт**
+
+![Python ба QGIS-ийн төв нүдний харьцуулалт](screenshots/qgis.png)
